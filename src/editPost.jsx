@@ -30,7 +30,7 @@ export default function EditPost() {
   useEffect(() => {
     const fetchPost = async () => {
       try {
-        const res = await axios.get(`http://localhost:5000/api/getPostID/${id}`, {
+        const res = await axios.get(`https://project-crud-blog-reactjs-express.onrender.com/api/getPostID/${id}`, {
           withCredentials: true,
         });
         const { title, content, category, thumbnail } = res.data;
@@ -67,7 +67,7 @@ export default function EditPost() {
     }
 
     try {
-      await axios.put(`http://localhost:5000/api/fixPost/${id}`, formData, {
+      await axios.put(`https://project-crud-blog-reactjs-express.onrender.com/fixPost/${id}`, formData, {
         withCredentials: true,
         headers: {
           'Content-Type': 'multipart/form-data',

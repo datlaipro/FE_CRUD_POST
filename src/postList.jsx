@@ -34,7 +34,7 @@ const PostList = () => {
 
   const handleDelete = async (postId) => {
     try {
-      await axios.delete(`http://localhost:5000/api/deletePost/${postId}`, {
+      await axios.delete(`https://project-crud-blog-reactjs-express.onrender.com/api/deletePost/${postId}`, {
         withCredentials: true,
       });
       setPosts((prev) => prev.filter((p) => p._id !== postId));

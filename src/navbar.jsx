@@ -28,7 +28,7 @@ const Navbar = () => {
 
   const handleLogout = async () => {
     try {
-      await fetch("http://localhost:5000/api/logout", {
+      await fetch("https://project-crud-blog-reactjs-express.onrender.com/api/logout", {
         method: "POST",
         credentials: "include",
       });

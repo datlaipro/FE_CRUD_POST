@@ -15,7 +15,7 @@ export default function StoryDetail() {
   useEffect(() => {
     const fetchStory = async () => {
       try {
-        const res = await axios.get(`http://localhost:5000/api/getPostID/${id}`, {
+        const res = await axios.get(`https://project-crud-blog-reactjs-express.onrender.com/api/getPostID/${id}`, {
           withCredentials: true,
         });
         setStory(res.data);
