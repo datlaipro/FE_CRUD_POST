@@ -67,7 +67,7 @@ export default function EditPost() {
     }
 
     try {
-      await axios.put(`https://project-crud-blog-reactjs-express.onrender.com/fixPost/${id}`, formData, {
+      await axios.put(`https://project-crud-blog-reactjs-express.onrender.com/api/fixPost/${id}`, formData, {
         withCredentials: true,
         headers: {
           'Content-Type': 'multipart/form-data',

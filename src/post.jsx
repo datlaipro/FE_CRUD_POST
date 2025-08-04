@@ -60,7 +60,7 @@ const navigate = useNavigate();
     }
 
     try {
-      const res = await axios.post('https://project-crud-blog-reactjs-express.onrender.comapi/createPost', formData, {
+      const res = await axios.post('https://project-crud-blog-reactjs-express.onrender.com/api/createPost', formData, {
         withCredentials: true,
         headers: {
           'Content-Type': 'multipart/form-data',
